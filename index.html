@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Browse a sample product catalogue, search and filter products, and manage a shopping cart.">
+<title>Janu's Mini Shop | Product Catalogue</title><link rel="stylesheet" href="style.css">
+</head><body>
+<header class="site-header"><div class="wrap header-inner"><a class="logo" href="#">Janu's Mini Shop</a><a class="cart-jump" href="#cart">Cart <span id="header-count">0</span></a></div></header>
+<main class="wrap">
+<section class="intro"><p class="eyebrow">SIMPLE · SMART · SHOP</p><h1>Find something you love.</h1><p>Explore our sample catalogue. Search, filter, sort and add items to your cart.</p></section>
+<section class="toolbar" aria-label="Product controls">
+<label for="search">Search products<input id="search" type="search" placeholder="Search by product name..." autocomplete="off"></label>
+<label for="category">Category<select id="category"><option value="all">All categories</option></select></label>
+<label for="sort">Sort by<select id="sort"><option value="default">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating">Rating: highest first</option></select></label>
+</section>
+<div class="results-line"><p id="results-count" aria-live="polite">Loading products...</p></div>
+<section id="product-grid" class="product-grid" aria-label="Product catalogue"></section>
+<p id="empty-message" class="empty-message" hidden>No products match your search. Try another word or category.</p>
+<section id="cart" class="cart-section"><div class="cart-heading"><div><p class="eyebrow">YOUR PICKS</p><h2>Shopping cart</h2></div><p><strong id="cart-count">0</strong> items</p></div>
+<div id="cart-items" class="cart-items"><p class="muted">Your cart is empty.</p></div><div class="cart-total"><span>Total</span><strong id="cart-total">₹0</strong></div></section>
+</main><footer><p>Sample student project · Product data is fictional</p></footer><script src="script.js"></script></body></html>
